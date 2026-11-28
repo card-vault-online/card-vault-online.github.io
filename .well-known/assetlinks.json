@@ -1,8 +1,0 @@
-[{
-  "relation": ["delegate_permission/common.handle_all_urls"],
-  "target": {
-    "namespace": "android_app",
-    "package_name": "io.github.cardvaultonline.cards",
-    "sha256_cert_fingerprints": ["C0:C1:F6:44:6D:42:FD:E0:90:6E:0D:4C:73:F7:BB:93:36:A6:02:E8:5E:EB:FB:6C:1D:0B:6C:C3:B3:16:2D:ED"]
-  }
-}]
